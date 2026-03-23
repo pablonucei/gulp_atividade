@@ -1,0 +1,19 @@
+$corprimaria:   #3498db;
+$corsecundaria: #2ecc71;
+$cortexto:      #333333;
+$corfundo:      #f5f5f5;
+
+body {
+    background-color: $corfundo;
+    color: $cortexto;
+    margin: 0;
+    padding: 2em;
+}
+ 
+h1 {
+    color: $corprimaria;
+}
+ 
+p {
+    color: $corsecundaria;
+}
